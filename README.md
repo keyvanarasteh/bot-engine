@@ -1,16 +1,57 @@
-# Public npm / Bun Plan: `@tgstack/bot-engine`
+<p align="center">
+  <img src="assets/cover.png" alt="@tgstack/bot-engine" width="100%" />
+</p>
+<!-- COVER_IMAGE_PROMPT: Minimalist modern dark tech banner (16:9, 1600x900) for @tgstack/bot-engine: glowing cyan and indigo modular gear-blocks, async task queue lanes, and cron clock arcs feeding into a central bot core on a deep #0B0F17 background, clean architectural tech style -->
 
-- **Source**: `packages/bot-engine`
-- **Tier**: 2 (Bot framework ecosystem)
-- **Internal dependencies**: `@tgstack/bot-core`
-- **Exports**: `.`, `./adapters/d1`
+# @tgstack/bot-engine
 
-## Why publish
-Adds modular bot composition (`defineModule`/`createBot`), task queue + runner, cron fan-out, broadcast/cleanup, and D1 adapters on top of `@tgstack/bot-core`.
+[![PR checks](https://github.com/keyvanarasteh/bot-engine/actions/workflows/pr.yml/badge.svg)](https://github.com/keyvanarasteh/bot-engine/actions/workflows/pr.yml)
+[![Publish](https://github.com/keyvanarasteh/bot-engine/actions/workflows/publish.yml/badge.svg)](https://github.com/keyvanarasteh/bot-engine/actions/workflows/publish.yml)
+[![npm](https://img.shields.io/npm/v/@tgstack/bot-engine.svg)](https://www.npmjs.com/package/@tgstack/bot-engine)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![GitHub](https://img.shields.io/github/stars/keyvanarasteh/bot-engine?style=flat)](https://github.com/keyvanarasteh/bot-engine)
 
-## Publish checklist
-- [ ] Publish `@tgstack/bot-core` first and pin its semver range in `publish-prep.mjs`.
-- [ ] Write a dedicated `packages/bot-engine/README.md`.
-- [ ] Add `license` (`MIT`), `keywords`, `homepage`, and `description` in `tools/publish-prep.mjs`.
-- [ ] Emit `dist/*.js` + `dist/*.d.ts` for `.` and `./adapters/d1`.
-- [ ] Set `publishConfig: { "registry": "https://registry.npmjs.org", "access": "public" }`.
+Modular bot engine on @tgstack/bot-core: defineModule/createBot, task queue + runner, cron fan-out, broadcast/cleanup, and D1 adapters.
+
+## Why
+
+Scaling a bot beyond a single command file requires isolated feature modules, background task queues, scheduled crons, and database adapters. @tgstack/bot-engine adds those seams cleanly on top of @tgstack/bot-core.
+
+## Install
+
+```bash
+bun add @tgstack/bot-engine
+# or
+npm install @tgstack/bot-engine
+```
+
+## Abilities
+
+| Module / Feature | Description |
+| --- | --- |
+| `Module System` | defineModule and createBot for composable bot features |
+| `Task Queue & Cron` | Background job runner and cron fan-out scheduler |
+| `Broadcast & Cleanup` | Throttled user broadcasts and stale-state cleanup |
+| `./adapters/d1` | Cloudflare D1 storage adapters for sessions, users, and tasks |
+
+## Development
+
+```bash
+bun install
+bun run typecheck
+bun run test
+bun run build
+```
+
+## Publishing
+
+```bash
+npm login
+npm publish --access public
+```
+
+Or trigger the **Publish Package** GitHub Actions workflow (`.github/workflows/publish.yml`) with npm Trusted Publishing (OIDC) or `NPM_TOKEN`.
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
