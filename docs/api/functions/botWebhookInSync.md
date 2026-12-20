@@ -8,7 +8,7 @@
 
 > **botWebhookInSync**(`info`, `bot`, `expected`): `boolean`
 
-Defined in: [src/setup.ts:24](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/setup.ts#L24)
+Defined in: [src/setup.ts:24](https://github.com/keyvanarasteh/bot-engine/blob/master/src/setup.ts#L24)
 
 True when the live webhook matches what this bot would set (url + secret + allowed updates).
 

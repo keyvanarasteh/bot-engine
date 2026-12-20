@@ -8,7 +8,7 @@
 
 > **useBot**(`bot`): `void`
 
-Defined in: [src/context.ts:32](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/context.ts#L32)
+Defined in: [src/context.ts:32](https://github.com/keyvanarasteh/bot-engine/blob/master/src/context.ts#L32)
 
 ## Parameters
 

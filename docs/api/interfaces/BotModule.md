@@ -6,7 +6,7 @@
 
 # Interface: BotModule
 
-Defined in: [src/module.ts:42](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L42)
+Defined in: [src/module.ts:42](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L42)
 
 One idea, as a module. Everything is optional except the name: a module adds commands and buttons in
 `register`, texts in `locales`, background work in `tasks`, cron jobs in `schedules`, and HTTP routes
@@ -18,7 +18,7 @@ in `routes`. Unlike workers-lab there is no `endpoints` map — Mini App call ro
 
 > `optional` **commands?**: [`CommandSpec`](CommandSpec.md)[]
 
-Defined in: [src/module.ts:45](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L45)
+Defined in: [src/module.ts:45](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L45)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/module.ts:45](https://github.com/keyvanarasteh/bot-engine/blob/
 
 > `optional` **locales?**: `Record`\<`string`, `Dictionary`\>
 
-Defined in: [src/module.ts:48](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L48)
+Defined in: [src/module.ts:48](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L48)
 
 `{ tr: { key: 'metin' }, en: { key: 'text' } }` — merged into the bot's dictionaries
 
@@ -36,7 +36,7 @@ Defined in: [src/module.ts:48](https://github.com/keyvanarasteh/bot-engine/blob/
 
 > **name**: `string`
 
-Defined in: [src/module.ts:44](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L44)
+Defined in: [src/module.ts:44](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L44)
 
 kebab-case, unique in the bot: `rce-watch`
 
@@ -46,7 +46,7 @@ kebab-case, unique in the bot: `rce-watch`
 
 > `optional` **privacy?**: `Record`\<`string`, `string`\>
 
-Defined in: [src/module.ts:53](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L53)
+Defined in: [src/module.ts:53](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L53)
 
 For /privacy: one sentence per locale saying what this module stores and for how long.
 
@@ -56,7 +56,7 @@ For /privacy: one sentence per locale saying what this module stores and for how
 
 > `optional` **routes?**: [`ModuleRoute`](ModuleRoute.md)\<`any`\>[]
 
-Defined in: [src/module.ts:51](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L51)
+Defined in: [src/module.ts:51](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L51)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [src/module.ts:51](https://github.com/keyvanarasteh/bot-engine/blob/
 
 > `optional` **schedules?**: `Record`\<`string`, [`Schedule`](../type-aliases/Schedule.md)\>
 
-Defined in: [src/module.ts:50](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L50)
+Defined in: [src/module.ts:50](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L50)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [src/module.ts:50](https://github.com/keyvanarasteh/bot-engine/blob/
 
 > `optional` **tasks?**: `Record`\<`string`, [`Task`](../type-aliases/Task.md)\>
 
-Defined in: [src/module.ts:49](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L49)
+Defined in: [src/module.ts:49](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L49)
 
 ## Methods
 
@@ -80,7 +80,7 @@ Defined in: [src/module.ts:49](https://github.com/keyvanarasteh/bot-engine/blob/
 
 > `optional` **cleanup**(`c`): `Promise`\<`void` \| `Record`\<`string`, `number`\>\>
 
-Defined in: [src/module.ts:57](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L57)
+Defined in: [src/module.ts:57](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L57)
 
 Nightly (03:00 UTC): delete what has expired. Return counts for the log.
 
@@ -100,7 +100,7 @@ Nightly (03:00 UTC): delete what has expired. Return counts for the log.
 
 > `optional` **forget**(`userId`): `Promise`\<`void`\>
 
-Defined in: [src/module.ts:55](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L55)
+Defined in: [src/module.ts:55](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L55)
 
 For /forget: delete everything this module stores about the user. Must not throw for a user with no data.
 
@@ -120,7 +120,7 @@ For /forget: delete everything this module stores about the user. Must not throw
 
 > `optional` **register**(`r`): `void`
 
-Defined in: [src/module.ts:46](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L46)
+Defined in: [src/module.ts:46](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L46)
 
 #### Parameters
 

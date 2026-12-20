@@ -6,7 +6,7 @@
 
 # Interface: CommandSpec
 
-Defined in: [src/module.ts:10](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L10)
+Defined in: [src/module.ts:10](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L10)
 
 A command for the menus (setMyCommands) and /help, with its description in each locale.
 
@@ -16,7 +16,7 @@ A command for the menus (setMyCommands) and /help, with its description in each 
 
 > `optional` **admin?**: `boolean`
 
-Defined in: [src/module.ts:15](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L15)
+Defined in: [src/module.ts:15](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L15)
 
 admin-only commands are left out of the public menu and /help
 
@@ -26,7 +26,7 @@ admin-only commands are left out of the public menu and /help
 
 > **command**: `string`
 
-Defined in: [src/module.ts:12](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L12)
+Defined in: [src/module.ts:12](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L12)
 
 1–32 characters: a–z, 0–9, _ (Telegram's rule)
 
@@ -36,4 +36,4 @@ Defined in: [src/module.ts:12](https://github.com/keyvanarasteh/bot-engine/blob/
 
 > **description**: `Record`\<`string`, `string`\>
 
-Defined in: [src/module.ts:13](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L13)
+Defined in: [src/module.ts:13](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L13)

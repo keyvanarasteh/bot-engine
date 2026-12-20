@@ -6,7 +6,7 @@
 
 # Interface: TaskQueue
 
-Defined in: [src/queue.ts:32](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/queue.ts#L32)
+Defined in: [src/queue.ts:32](https://github.com/keyvanarasteh/bot-engine/blob/master/src/queue.ts#L32)
 
 Anything that delivers task messages. Cloudflare Queues: `(ns satisfies TaskQueue)` — its
 `send(body, { delaySeconds })` matches this shape exactly.
@@ -17,7 +17,7 @@ Anything that delivers task messages. Cloudflare Queues: `(ns satisfies TaskQueu
 
 > **send**(`body`, `opts?`): `Promise`\<`void`\>
 
-Defined in: [src/queue.ts:33](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/queue.ts#L33)
+Defined in: [src/queue.ts:33](https://github.com/keyvanarasteh/bot-engine/blob/master/src/queue.ts#L33)
 
 #### Parameters
 

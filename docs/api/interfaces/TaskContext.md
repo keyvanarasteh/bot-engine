@@ -6,7 +6,7 @@
 
 # Interface: TaskContext
 
-Defined in: [src/queue.ts:22](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/queue.ts#L22)
+Defined in: [src/queue.ts:22](https://github.com/keyvanarasteh/bot-engine/blob/master/src/queue.ts#L22)
 
 A task/schedule context: everything an update handler gets, plus the bot and the queue
 (absent when the consumer configured no queue — handlers check before promising a run).
@@ -47,7 +47,7 @@ Defined in: node\_modules/@tgstack/bot-core/dist/context.d.ts:45
 
 > `readonly` **bot**: [`Bot`](Bot.md)
 
-Defined in: [src/context.ts:12](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/context.ts#L12)
+Defined in: [src/context.ts:12](https://github.com/keyvanarasteh/bot-engine/blob/master/src/context.ts#L12)
 
 #### Inherited from
 
@@ -113,7 +113,7 @@ Defined in: node\_modules/@tgstack/bot-core/dist/context.d.ts:48
 
 > **task**: `object`
 
-Defined in: [src/queue.ts:23](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/queue.ts#L23)
+Defined in: [src/queue.ts:23](https://github.com/keyvanarasteh/bot-engine/blob/master/src/queue.ts#L23)
 
 #### attempts
 
@@ -161,7 +161,7 @@ Backs `trackUserMiddleware` / `blockCheckMiddleware`; without them no user row i
 
 > `optional` **enqueue**(`name`, `input`, `opts?`): `Promise`\<`void`\>
 
-Defined in: [src/context.ts:13](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/context.ts#L13)
+Defined in: [src/context.ts:13](https://github.com/keyvanarasteh/bot-engine/blob/master/src/context.ts#L13)
 
 Background task queue, when the consumer provides one (`/broadcast` and friends).
 

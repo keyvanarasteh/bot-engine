@@ -6,7 +6,7 @@
 
 # Interface: QueueBatch\<T\>
 
-Defined in: [src/runner.ts:21](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/runner.ts#L21)
+Defined in: [src/runner.ts:21](https://github.com/keyvanarasteh/bot-engine/blob/master/src/runner.ts#L21)
 
 ## Type Parameters
 
@@ -20,4 +20,4 @@ Defined in: [src/runner.ts:21](https://github.com/keyvanarasteh/bot-engine/blob/
 
 > **messages**: [`QueueMessage`](QueueMessage.md)\<`T`\>[]
 
-Defined in: [src/runner.ts:22](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/runner.ts#L22)
+Defined in: [src/runner.ts:22](https://github.com/keyvanarasteh/bot-engine/blob/master/src/runner.ts#L22)

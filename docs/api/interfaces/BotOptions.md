@@ -6,7 +6,7 @@
 
 # Interface: BotOptions
 
-Defined in: [src/bot.ts:27](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/bot.ts#L27)
+Defined in: [src/bot.ts:27](https://github.com/keyvanarasteh/bot-engine/blob/master/src/bot.ts#L27)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/bot.ts:27](https://github.com/keyvanarasteh/bot-engine/blob/65a
 
 > `optional` **fallbackLocale?**: `string`
 
-Defined in: [src/bot.ts:31](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/bot.ts#L31)
+Defined in: [src/bot.ts:31](https://github.com/keyvanarasteh/bot-engine/blob/master/src/bot.ts#L31)
 
 the language used when the user's is not available; default 'en'
 
@@ -24,7 +24,7 @@ the language used when the user's is not available; default 'en'
 
 > `optional` **rateLimit?**: `object`
 
-Defined in: [src/bot.ts:29](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/bot.ts#L29)
+Defined in: [src/bot.ts:29](https://github.com/keyvanarasteh/bot-engine/blob/master/src/bot.ts#L29)
 
 per user and update kind, per window; default 20 per 60 s
 

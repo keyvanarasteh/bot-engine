@@ -6,7 +6,7 @@
 
 # Class: MemoryTaskQueue
 
-Defined in: [src/queue.ts:47](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/queue.ts#L47)
+Defined in: [src/queue.ts:47](https://github.com/keyvanarasteh/bot-engine/blob/master/src/queue.ts#L47)
 
 In-memory queue: tests, single-isolate dev, and bots without a real queue product.
 `drain(runner)` delivers what is due now (delayed messages wait for their second), so a
@@ -32,7 +32,7 @@ bot on memory alone can still exercise its whole task flow.
 
 > `readonly` **sent**: `object`[] = `[]`
 
-Defined in: [src/queue.ts:48](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/queue.ts#L48)
+Defined in: [src/queue.ts:48](https://github.com/keyvanarasteh/bot-engine/blob/master/src/queue.ts#L48)
 
 #### body
 
@@ -48,7 +48,7 @@ Defined in: [src/queue.ts:48](https://github.com/keyvanarasteh/bot-engine/blob/6
 
 > **drain**(`runner`, `nowSec?`): `Promise`\<`number`\>
 
-Defined in: [src/queue.ts:60](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/queue.ts#L60)
+Defined in: [src/queue.ts:60](https://github.com/keyvanarasteh/bot-engine/blob/master/src/queue.ts#L60)
 
 Runs every due message through `runTask` (see runner.ts). Returns how many ran.
 
@@ -72,7 +72,7 @@ Runs every due message through `runTask` (see runner.ts). Returns how many ran.
 
 > **due**(`nowSec?`): [`TaskMessage`](../interfaces/TaskMessage.md)[]
 
-Defined in: [src/queue.ts:55](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/queue.ts#L55)
+Defined in: [src/queue.ts:55](https://github.com/keyvanarasteh/bot-engine/blob/master/src/queue.ts#L55)
 
 Messages whose delay has passed, in send order.
 
@@ -92,7 +92,7 @@ Messages whose delay has passed, in send order.
 
 > **send**(`body`, `opts?`): `Promise`\<`void`\>
 
-Defined in: [src/queue.ts:50](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/queue.ts#L50)
+Defined in: [src/queue.ts:50](https://github.com/keyvanarasteh/bot-engine/blob/master/src/queue.ts#L50)
 
 #### Parameters
 

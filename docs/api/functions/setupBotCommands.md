@@ -8,7 +8,7 @@
 
 > **setupBotCommands**(`api`, `bot`, `locales?`): `Promise`\<`void`\>
 
-Defined in: [src/setup.ts:14](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/setup.ts#L14)
+Defined in: [src/setup.ts:14](https://github.com/keyvanarasteh/bot-engine/blob/master/src/setup.ts#L14)
 
 Pushes the bot's menu per locale (every locale the modules contributed + the fallback).
 

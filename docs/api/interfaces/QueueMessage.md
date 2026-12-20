@@ -6,7 +6,7 @@
 
 # Interface: QueueMessage\<T\>
 
-Defined in: [src/runner.ts:13](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/runner.ts#L13)
+Defined in: [src/runner.ts:13](https://github.com/keyvanarasteh/bot-engine/blob/master/src/runner.ts#L13)
 
 One delivered message, as every queue product hands it over (Cloudflare Queues shape).
 
@@ -22,7 +22,7 @@ One delivered message, as every queue product hands it over (Cloudflare Queues s
 
 > **attempts**: `number`
 
-Defined in: [src/runner.ts:15](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/runner.ts#L15)
+Defined in: [src/runner.ts:15](https://github.com/keyvanarasteh/bot-engine/blob/master/src/runner.ts#L15)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/runner.ts:15](https://github.com/keyvanarasteh/bot-engine/blob/
 
 > **body**: `T`
 
-Defined in: [src/runner.ts:14](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/runner.ts#L14)
+Defined in: [src/runner.ts:14](https://github.com/keyvanarasteh/bot-engine/blob/master/src/runner.ts#L14)
 
 ## Methods
 
@@ -38,7 +38,7 @@ Defined in: [src/runner.ts:14](https://github.com/keyvanarasteh/bot-engine/blob/
 
 > **ack**(): `void`
 
-Defined in: [src/runner.ts:16](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/runner.ts#L16)
+Defined in: [src/runner.ts:16](https://github.com/keyvanarasteh/bot-engine/blob/master/src/runner.ts#L16)
 
 #### Returns
 
@@ -50,7 +50,7 @@ Defined in: [src/runner.ts:16](https://github.com/keyvanarasteh/bot-engine/blob/
 
 > **retry**(): `void`
 
-Defined in: [src/runner.ts:17](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/runner.ts#L17)
+Defined in: [src/runner.ts:17](https://github.com/keyvanarasteh/bot-engine/blob/master/src/runner.ts#L17)
 
 #### Returns
 

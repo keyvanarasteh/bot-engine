@@ -6,7 +6,7 @@
 
 # Interface: BroadcastSource
 
-Defined in: [src/tasks.ts:12](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/tasks.ts#L12)
+Defined in: [src/tasks.ts:12](https://github.com/keyvanarasteh/bot-engine/blob/master/src/tasks.ts#L12)
 
 Where the broadcast gets its recipients: pages of `{ id, chatId }` in id order.
 
@@ -16,7 +16,7 @@ Where the broadcast gets its recipients: pages of `{ id, chatId }` in id order.
 
 > **next**(`afterId`, `limit`): `Promise`\<`object`[]\>
 
-Defined in: [src/tasks.ts:14](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/tasks.ts#L14)
+Defined in: [src/tasks.ts:14](https://github.com/keyvanarasteh/bot-engine/blob/master/src/tasks.ts#L14)
 
 Users with `blocked = 0` and `id > afterId`, ascending by id, at most `limit` rows.
 

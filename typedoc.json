@@ -10,5 +10,6 @@
   "readme": "none",
   "excludePrivate": true,
   "excludeInternal": true,
-  "hideGenerator": true
+  "hideGenerator": true,
+  "gitRevision": "master"
 }

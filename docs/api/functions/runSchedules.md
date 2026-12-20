@@ -8,7 +8,7 @@
 
 > **runSchedules**(`bot`, `services`, `tick`, `waitUntil?`): `Promise`\<`void`\>
 
-Defined in: [src/schedules.ts:18](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/schedules.ts#L18)
+Defined in: [src/schedules.ts:18](https://github.com/keyvanarasteh/bot-engine/blob/master/src/schedules.ts#L18)
 
 Runs every job on the cron, then the engine's own cleanup enqueue when it is the nightly slot.
 

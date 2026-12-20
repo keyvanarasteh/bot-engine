@@ -6,7 +6,7 @@
 
 # Interface: ModuleRoute\<E\>
 
-Defined in: [src/module.ts:31](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L31)
+Defined in: [src/module.ts:31](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L31)
 
 An HTTP route of a module, mounted by the consumer wherever it mounts routes
 (with @tgstack/edge: `router.on(r.method, '/m/<module><r.path>', r.handler)`).
@@ -24,7 +24,7 @@ Authenticate it yourself. The env type is the consumer's — module closures car
 
 > **handler**: (`req`, `env`, `ctx`, `params`) => `Response` \| `Promise`\<`Response`\>
 
-Defined in: [src/module.ts:34](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L34)
+Defined in: [src/module.ts:34](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L34)
 
 #### Parameters
 
@@ -54,7 +54,7 @@ Defined in: [src/module.ts:34](https://github.com/keyvanarasteh/bot-engine/blob/
 
 > **method**: `"GET"` \| `"POST"` \| `"PUT"` \| `"DELETE"`
 
-Defined in: [src/module.ts:32](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L32)
+Defined in: [src/module.ts:32](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L32)
 
 ***
 
@@ -62,4 +62,4 @@ Defined in: [src/module.ts:32](https://github.com/keyvanarasteh/bot-engine/blob/
 
 > **path**: `string`
 
-Defined in: [src/module.ts:33](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/module.ts#L33)
+Defined in: [src/module.ts:33](https://github.com/keyvanarasteh/bot-engine/blob/master/src/module.ts#L33)

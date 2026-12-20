@@ -6,7 +6,7 @@
 
 # Interface: TaskMessage
 
-Defined in: [src/queue.ts:11](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/queue.ts#L11)
+Defined in: [src/queue.ts:11](https://github.com/keyvanarasteh/bot-engine/blob/master/src/queue.ts#L11)
 
 A background task message. The name is the key a module used in `tasks: { name: fn }`.
 Inputs are JSON: keep them small (ids, not whole rows).
@@ -17,7 +17,7 @@ Inputs are JSON: keep them small (ids, not whole rows).
 
 > **enqueuedAt**: `number`
 
-Defined in: [src/queue.ts:14](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/queue.ts#L14)
+Defined in: [src/queue.ts:14](https://github.com/keyvanarasteh/bot-engine/blob/master/src/queue.ts#L14)
 
 ***
 
@@ -25,7 +25,7 @@ Defined in: [src/queue.ts:14](https://github.com/keyvanarasteh/bot-engine/blob/6
 
 > **input**: `unknown`
 
-Defined in: [src/queue.ts:13](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/queue.ts#L13)
+Defined in: [src/queue.ts:13](https://github.com/keyvanarasteh/bot-engine/blob/master/src/queue.ts#L13)
 
 ***
 
@@ -33,4 +33,4 @@ Defined in: [src/queue.ts:13](https://github.com/keyvanarasteh/bot-engine/blob/6
 
 > **name**: `string`
 
-Defined in: [src/queue.ts:12](https://github.com/keyvanarasteh/bot-engine/blob/65a90538b870ce7ee070bee2d1a28cd00f1e3803/src/queue.ts#L12)
+Defined in: [src/queue.ts:12](https://github.com/keyvanarasteh/bot-engine/blob/master/src/queue.ts#L12)
